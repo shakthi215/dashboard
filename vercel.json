@@ -1,6 +1,6 @@
 {
   "version": 2,
   "env": {
-    "MONGODB_URI": "@mongodb_uri"
+    "MONGODB_URI": "mongodb+srv://aristo200212_db_user:CuGo9mMZV9gfhfxk@cluster0.npbqyck.mongodb.net/truestate_retail?retryWrites=true&w=majority&tls=true&tlsAllowInvalidCertificates=true"
   }
 }
