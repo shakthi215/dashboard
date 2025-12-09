@@ -1,0 +1,135 @@
+/* Wrapper for horizontal scroll */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1rem;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Scrollbar Styling */
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: #b6b6b6;
+  border-radius: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.transaction-table {
+  width: max-content;
+  min-width: 1200px;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+/* Sticky Header */
+.transaction-table thead {
+  background: #fafafa;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 2px solid #ddd;
+}
+
+.transaction-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+}
+
+.transaction-table td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+  white-space: nowrap;
+}
+
+/* Row hover */
+.transaction-table tbody tr:hover {
+  background-color: #f8f9ff;
+}
+
+/* Zebra rows */
+.transaction-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* Highlight final amount */
+.final-amount {
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+/* Status badges */
+.status-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.completed {
+  background: #e6ffe9;
+  color: #0a7a20;
+}
+
+.status-badge.pending {
+  background: #fff6d9;
+  color: #b08900;
+}
+
+.status-badge.cancelled {
+  background: #ffe3e3;
+  color: #c60000;
+}
+
+.status-badge.returned {
+  background: #e6f1ff;
+  color: #0044aa;
+}
+
+/* No Results Animation */
+.no-results {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+.no-results-box {
+  text-align: center;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  background: #f6f7ff;
+  border: 1px solid #dcdfff;
+  animation: fadeIn 0.4s ease;
+}
+
+.no-results-box .emoji {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+  opacity: 0.8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
